@@ -17,10 +17,10 @@ services:
     image: mysql:latest
     container_name: mysql-server
     environment:
-      MYSQL_ROOT_PASSWORD: <redacted>
+      MYSQL_ROOT_PASSWORD: <redacted>  # local dev only
       MYSQL_DATABASE: wordpress_dp
-      MYSQL_USER: REMOVED
-      MYSQL_PASSWORD: <redacted>
+      MYSQL_USER: wpuser  # local dev only
+      MYSQL_PASSWORD: <redacted>  # local dev only
     volumes:
       - mysql_data:/var/lib/mysql
     restart: always

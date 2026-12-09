@@ -1,0 +1,11 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*.sqlite3
+.venv/
+venv/
+.env
+# Node / misc
+node_modules/
+staticfiles/
+*.log

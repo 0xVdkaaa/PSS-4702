@@ -1,7 +1,7 @@
 <?php
 $servername = "mysql"; // gunakan nama service dari docker-compose.yml
-$username = "REMOVED";
-$password = "REMOVED";
+$username = "wpuser"; // local dev only - change via env for real use
+$password = "wppass"; // local dev only - change via env for real use
 $dbname = "wordpress_dp";
 
 $conn = new mysqli($servername, $username, $password, $dbname);
